@@ -1,0 +1,10 @@
+{
+  "search": "Tanzania",
+  "adventureStyles": [
+    "safari"
+  ],
+  "minDuration": 5,
+  "maxPrice": 3000,
+  "currency": "USD",
+  "maxItems": 50
+}

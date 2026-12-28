@@ -1,0 +1,8 @@
+{
+  "search": "Danube",
+  "adventureStyles": [
+    "river-cruise"
+  ],
+  "maxDuration": 8,
+  "maxItems": 50
+}
